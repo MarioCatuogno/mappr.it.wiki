@@ -3,7 +3,7 @@
 
 <img src="http://mappr.it/wp-content/uploads/2016/02/git_python.png" />
 
-### Table of Contents
+## Table of Contents
 
 * [Python Course](#python-course)
 
