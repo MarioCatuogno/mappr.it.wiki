@@ -1,7 +1,7 @@
 # Python
 *A collection of Python articles on Mappr.it*
 
-<a href="https://github.com/MarioCatuogno/mappr.it/wiki/Python">
+<img src="http://mappr.it/wp-content/uploads/2016/02/git_python.png" />
 
 ### Table of Contents
 
