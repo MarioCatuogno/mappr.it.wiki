@@ -4,6 +4,7 @@ Mappr.it Website
 ===============
 
 - [Home](http://mappr.it) 
+- [My Digital Toolbox](http://mappr.it/my-digital-toolbox/)
 - [Useful Links](http://mappr.it/useful-links/)
 
 ###Articles
