@@ -3,8 +3,7 @@
 Mappr.it Website
 ===============
 
-- [Home](http://mappr.it) 
-- [My Digital Toolbox](http://mappr.it/my-digital-toolbox/)
+- [Home](http://mappr.it)
 - [Useful Links](http://mappr.it/useful-links/)
 
 ###Articles
