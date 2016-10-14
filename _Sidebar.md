@@ -10,8 +10,8 @@ Mappr.it Website
 
 ###Articles
 - [[Big Data]]
+- [[Database]]
 - [[Data Science]]
 - [[Python]]
 - [[R]]
 - [[Statistics]]
-- [[Tutorials]]
