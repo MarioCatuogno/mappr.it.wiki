@@ -4,12 +4,13 @@ Mappr.it Website
 ===============
 
 - [Home](http://mappr.it)
+- [My Digital Toolbox](http://mappr.it/my-digital-toolbox/)
 - [Useful Links](http://mappr.it/useful-links/)
 
 ###Articles
-- [[Data Science]] 
-- [[Python]] 
+- [[Data Science]]
+- [[Python]]
 - [[R]]
 - [[Statistics]]
 - [[Tutorials]]
-- [[Various Stuff]] 
+- [[Big Data]] 

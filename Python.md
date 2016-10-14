@@ -9,5 +9,4 @@
 
 ## Python Course
 
-* [Python 101 : Basics](http://mappr.it/2016/02/25/python-101-basics/)
-* [Python 102 : IDE](http://mappr.it/2016/03/08/python-102-ide/)
+* [Python 101 : Introduction](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/python/python_101.md)
