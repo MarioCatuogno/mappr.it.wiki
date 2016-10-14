@@ -3,7 +3,8 @@
 Mappr.it Website
 ===============
 
-- [Home](http://mappr.it)
+- [Home](https://github.com/MarioCatuogno/Mappr.it/wiki)
+- [Glossary](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/data_science/glossary.md)
 - [My Digital Toolbox](http://mappr.it/my-digital-toolbox/)
 - [Useful Links](http://mappr.it/useful-links/)
 
@@ -13,4 +14,4 @@ Mappr.it Website
 - [[R]]
 - [[Statistics]]
 - [[Tutorials]]
-- [[Big Data]] 
+- [[Big Data]]
