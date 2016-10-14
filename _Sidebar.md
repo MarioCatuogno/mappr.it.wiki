@@ -6,7 +6,7 @@ Mappr.it Website
 - [Home](https://github.com/MarioCatuogno/Mappr.it/wiki)
 - [Glossary](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/data_science/glossary.md)
 - [My Digital Toolbox](http://mappr.it/my-digital-toolbox/)
-- [Useful Links](http://mappr.it/useful-links/)
+- [Useful Links](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/various/useful_links.md)
 
 ###Articles
 - [[Data Science]]
