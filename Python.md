@@ -1,5 +1,5 @@
 # Python
-*A collection of Python articles on Mappr.it*
+*A collection of articles about Python*
 
 <img src="http://mappr.it/wp-content/uploads/2016/02/git_python.png" />
 
