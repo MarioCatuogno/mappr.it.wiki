@@ -9,9 +9,9 @@ Mappr.it Website
 - [Useful Links](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/various/useful_links.md)
 
 ###Articles
+- [[Big Data]]
 - [[Data Science]]
 - [[Python]]
 - [[R]]
 - [[Statistics]]
 - [[Tutorials]]
-- [[Big Data]]
