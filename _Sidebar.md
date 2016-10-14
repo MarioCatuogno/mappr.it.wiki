@@ -1,4 +1,4 @@
-[[[http://mappr.it/wp-content/uploads/2016/02/favicon.png|alt="Mappr.it logo"|height=210px|width=210px]]](http://mappr.it)
+[[[https://raw.githubusercontent.com/MarioCatuogno/Mappr.it/master/graphics/favicon.png|alt="Mappr.it logo"|height=210px|width=210px]]](http://mappr.it)
 
 Mappr.it Website
 ===============
