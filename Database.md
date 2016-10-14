@@ -5,7 +5,6 @@
 
 ## Table of Contents
 
-* [Data Science](#data-science)
 * [Database](#database)
 * [SQL Course](#sql-course)
 
