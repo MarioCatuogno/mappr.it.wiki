@@ -17,7 +17,12 @@
 ## Hadoop in details
 
 * [Hadoop 101 : Data Modeling](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/hadoop_101.md)
+* [Hadoop 102 : HDFS](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/hadoop_102.md)
 
 ## Software
 
+* [Apache Avro](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_avro.md)
+* [Apache HBase](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_hbase.md)
+* [Apache Hive](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_hive.md)
+* [Apache Parquet](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_parquet.md)
 * [Apache Sqoop](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_sqoop.md)
