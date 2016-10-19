@@ -10,7 +10,7 @@
 
 ## Database
 
-* [Database Architectures](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/sql/db_architectures.md)
+* [Database Architectures](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/database/db_architectures.md)
 
 ## SQL Course
-* [SQL 101 : Introduction](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/sql/sql_101.md)
+* [SQL 101 : Introduction](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/database/sql_101.md)
