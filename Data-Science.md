@@ -1,7 +1,7 @@
 # Data Science
 *A collection of articles about Data Science*
 
-<img src="http://mappr.it/wp-content/uploads/2016/02/git_tutorials.png" />
+<img src="https://raw.githubusercontent.com/MarioCatuogno/Mappr.it/master/graphics/wiki_data_science2.png" />
 
 ## Table of Contents
 

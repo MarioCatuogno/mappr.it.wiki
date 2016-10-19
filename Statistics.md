@@ -1,6 +1,6 @@
 # Statistics
 *A collection of articles about Statistics*
 
-<img src="http://mappr.it/wp-content/uploads/2016/02/git_statistics.png" />
+<img src="https://raw.githubusercontent.com/MarioCatuogno/Mappr.it/master/graphics/wiki_statistics2.png" />
 
 ## Table of Contents

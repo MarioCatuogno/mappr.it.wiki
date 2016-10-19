@@ -1,7 +1,7 @@
 # R
 *A collection of articles about R*
 
-<img src="http://mappr.it/wp-content/uploads/2016/02/git_r.png" />
+<img src="https://raw.githubusercontent.com/MarioCatuogno/Mappr.it/master/graphics/wiki_r2.png" />
 
 ## Table of Contents
 

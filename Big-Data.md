@@ -1,7 +1,7 @@
 # Big Data
 *A collection of articles on Big Data*
 
-<img src="http://mappr.it/wp-content/uploads/2016/02/git_various.png" />
+<img src="https://raw.githubusercontent.com/MarioCatuogno/Mappr.it/master/graphics/wiki_bigdata2.png" />
 
 ## Table of Contents
 

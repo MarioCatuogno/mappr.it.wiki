@@ -1,7 +1,7 @@
 # Database
 *A collection of articles about Database*
 
-<img src="http://mappr.it/wp-content/uploads/2016/02/git_data_science.png" />
+<img src="https://raw.githubusercontent.com/MarioCatuogno/Mappr.it/master/graphics/wiki_database2.png" />
 
 ## Table of Contents
 
