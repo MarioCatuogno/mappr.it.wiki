@@ -27,4 +27,6 @@
 * [Apache Hive](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_hive.md)
 * [Apache Impala](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_impala.md)
 * [Apache Parquet](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_parquet.md)
+* [Apache Pig](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_pig.md)
+* [Apache Spark](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_spark.md)
 * [Apache Sqoop](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_sqoop.md)
