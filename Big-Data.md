@@ -34,3 +34,4 @@
 * [Apache Pig](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_pig.md)
 * [Apache Spark](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_spark.md)
 * [Apache Sqoop](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_sqoop.md)
+* [Apache Zookeeper](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/apache_zookeeper.md)
