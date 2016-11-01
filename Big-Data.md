@@ -19,6 +19,7 @@
 * [Hadoop 101 : Data Modeling](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/hadoop_101.md)
 * [Hadoop 102 : HDFS](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/hadoop_102.md)
 * [Hadoop 103 : MapReduce](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/hadoop_103.md)
+* [Hadoop 104 : Yarn](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/hadoop_104.md)
 * [Hadoop 201 : Data Warehouse](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/bigdata/hadoop_201.md)
 
 ## Software
