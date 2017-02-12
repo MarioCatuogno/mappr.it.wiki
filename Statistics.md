@@ -9,4 +9,5 @@
 
 ## SAS Course
 
-* [SAS 101 : SAS System](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/statistics/sas_101.md)
+* [SAS 101 : Introduction](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/statistics/sas_101.md)
+* [SAS 102 : Importing data](https://github.com/MarioCatuogno/Mappr.it/blob/master/articles/statistics/sas_102.md)
